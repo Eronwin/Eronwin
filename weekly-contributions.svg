@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="820" height="260" viewBox="0 0 820 260" role="img" aria-labelledby="title desc">
   <title id="title">Recent 12 Weeks Contributions</title>
-  <desc id="desc">3364 GitHub contributions from 10/4 to 12/21, grouped by week. Current weekly streak is 17 weeks.</desc>
+  <desc id="desc">3071 GitHub contributions from 10/4 to 12/22, grouped by week. Current weekly streak is 17 weeks.</desc>
   <style>
     .title { fill: #c0caf5; font: 700 20px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
     .subtitle { fill: #7dcfff; font: 500 13px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
@@ -9,7 +9,7 @@
   </style>
   <rect width="820" height="260" rx="14" fill="#1a1b27" />
   <text x="32" y="40" class="title">Recent 12 Weeks</text>
-  <text x="32" y="62" class="subtitle">17-week current streak · last 12 shown · 3364 contributions · 10/4 - 12/21</text>
+  <text x="32" y="62" class="subtitle">17-week current streak · last 12 shown · 3071 contributions · 10/4 - 12/22</text>
   <line x1="48" y1="82" x2="772" y2="82" class="grid" />
   <line x1="48" y1="137" x2="772" y2="137" class="grid" />
   <line x1="48" y1="192" x2="772" y2="192" class="grid" />
@@ -26,32 +26,32 @@
     </g>
     <g>
       <title>W42 (10/18): 93 contributions</title>
-      <rect x="183.1" y="184.0" width="31.4" height="8.0" rx="6" fill="#414868" />
+      <rect x="183.1" y="183.4" width="31.4" height="8.6" rx="6" fill="#414868" />
       <text x="198.8" y="218" text-anchor="middle" class="axis">W42</text>
     </g>
     <g>
       <title>W43 (10/25): 124 contributions</title>
-      <rect x="243.5" y="183.9" width="31.4" height="8.1" rx="6" fill="#414868" />
+      <rect x="243.5" y="180.5" width="31.4" height="11.5" rx="6" fill="#414868" />
       <text x="259.2" y="218" text-anchor="middle" class="axis">W43</text>
     </g>
     <g>
       <title>W44 (11/1): 106 contributions</title>
-      <rect x="303.8" y="184.0" width="31.4" height="8.0" rx="6" fill="#414868" />
+      <rect x="303.8" y="182.2" width="31.4" height="9.8" rx="6" fill="#414868" />
       <text x="319.5" y="218" text-anchor="middle" class="axis">W44</text>
     </g>
     <g>
-      <title>W45 (11/8): 35 contributions</title>
+      <title>W45 (11/8): 47 contributions</title>
       <rect x="364.1" y="184.0" width="31.4" height="8.0" rx="6" fill="#414868" />
       <text x="379.8" y="218" text-anchor="middle" class="axis">W45</text>
     </g>
     <g>
       <title>W46 (11/15): 118 contributions</title>
-      <rect x="424.5" y="184.0" width="31.4" height="8.0" rx="6" fill="#414868" />
+      <rect x="424.5" y="181.1" width="31.4" height="10.9" rx="6" fill="#414868" />
       <text x="440.2" y="218" text-anchor="middle" class="axis">W46</text>
     </g>
     <g>
       <title>W47 (11/22): 263 contributions</title>
-      <rect x="484.8" y="174.8" width="31.4" height="17.2" rx="6" fill="#414868" />
+      <rect x="484.8" y="167.6" width="31.4" height="24.4" rx="6" fill="#9ece6a" />
       <text x="500.5" y="218" text-anchor="middle" class="axis">W47</text>
     </g>
     <g>
@@ -60,18 +60,18 @@
       <text x="560.8" y="218" text-anchor="middle" class="axis">W48</text>
     </g>
     <g>
-      <title>W49 (12/6): 536 contributions</title>
-      <rect x="605.5" y="156.9" width="31.4" height="35.1" rx="6" fill="#9ece6a" />
+      <title>W49 (12/6): 1020 contributions</title>
+      <rect x="605.5" y="97.6" width="31.4" height="94.4" rx="6" fill="#7aa2f7" />
       <text x="621.2" y="218" text-anchor="middle" class="axis">W49</text>
     </g>
     <g>
-      <title>W50 (12/13): 1681 contributions</title>
+      <title>W50 (12/13): 1188 contributions</title>
       <rect x="665.8" y="82.0" width="31.4" height="110.0" rx="6" fill="#7aa2f7" />
       <text x="681.5" y="218" text-anchor="middle" class="axis">W50</text>
     </g>
     <g>
-      <title>W51 (12/20): 299 contributions</title>
-      <rect x="726.1" y="172.4" width="31.4" height="19.6" rx="6" fill="#414868" />
+      <title>W51 (12/20): 3 contributions</title>
+      <rect x="726.1" y="184.0" width="31.4" height="8.0" rx="6" fill="#414868" />
       <text x="741.8" y="218" text-anchor="middle" class="axis">W51</text>
     </g>
 </svg>
